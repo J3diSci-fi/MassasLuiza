@@ -15,18 +15,3 @@ massas-luiza-site/
 
 ## Testar no computador
 Dê dois cliques no `index.html`.
-
-## Colocar online (grátis)
-**Opção mais rápida: Netlify Drop**
-1. Acesse app.netlify.com/drop (crie conta grátis).
-2. Arraste a pasta `massas-luiza-site` para a página.
-3. Você recebe um link tipo `nome.netlify.app`. Envie esse link por email.
-
-**Alternativas:** Cloudflare Pages, GitHub Pages, Vercel (mesmo processo: enviar a pasta).
-
-## Domínio próprio (opcional)
-Registre `massasluiza.com.br` em registro.br (aceita CPF, não exige MEI). Depois aponte o domínio nas configurações do Netlify.
-
-## Antes de apresentar
-- Confirmar com a empresa se (87) 98156-8934 é o WhatsApp de pedidos (número em `js/main.js`)
-- Trocar os prints por fotos originais (veja `assets/img/LEIA-ME.txt`)
