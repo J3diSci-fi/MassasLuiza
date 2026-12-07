@@ -1,0 +1,8 @@
+Imagens atuais:
+- logo.png e favicon.png: recortados de uma foto do Instagram (pedir o logo original, de preferência PNG transparente).
+- post-*.jpg: posts originais, reduzidos para a web.
+- produto-*.jpg: recortes dos posts, usados na seção Produtos.
+
+Para trocar, mantenha os mesmos nomes de arquivo.
+Dica: fotos com até ~300 KB cada (compactar em squoosh.app).
+Use somente imagens que a empresa autorizar.
